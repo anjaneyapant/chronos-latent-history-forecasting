@@ -1,0 +1,29 @@
+{
+  "root": "/home/aj_karti/projects/chronos-reproduction",
+  "out": "fresh_results/main_public",
+  "models": [
+    "public"
+  ],
+  "datasets": [
+    "exchange_rate",
+    "monash_weather",
+    "ercot",
+    "monash_nn5_weekly",
+    "monash_tourism_monthly"
+  ],
+  "methods": [
+    "raw",
+    "linear",
+    "impute",
+    "smooth"
+  ],
+  "limit": 8,
+  "samples": 40,
+  "contexts": 4,
+  "batch": 2,
+  "repeats": 2,
+  "context_length": 512,
+  "device": "cuda",
+  "pilot": false,
+  "toy": false
+}

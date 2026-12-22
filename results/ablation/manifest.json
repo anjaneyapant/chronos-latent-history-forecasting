@@ -1,0 +1,31 @@
+{
+  "root": "/home/aj_karti/projects/chronos-reproduction",
+  "out": "fresh_results/ablation",
+  "models": [
+    "public",
+    "real",
+    "mixed",
+    "synthetic"
+  ],
+  "datasets": [
+    "exchange_rate",
+    "monash_weather",
+    "ercot",
+    "monash_nn5_weekly",
+    "monash_tourism_monthly"
+  ],
+  "methods": [
+    "raw",
+    "impute",
+    "smooth"
+  ],
+  "limit": 4,
+  "samples": 40,
+  "contexts": 4,
+  "batch": 2,
+  "repeats": 1,
+  "context_length": 512,
+  "device": "cuda",
+  "pilot": true,
+  "toy": false
+}
